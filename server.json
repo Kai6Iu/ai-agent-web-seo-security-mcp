@@ -7,8 +7,17 @@
     "url": "https://github.com/Kai6Iu/ai-agent-web-seo-security-mcp",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://kai6iu-dev-tools.pages.dev/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Kai6Iu/Kai6Iu.github.io/main/icons/09_seo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
