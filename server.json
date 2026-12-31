@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.Kai6Iu/ai-agent-web-seo-security-mcp",
+  "description": "URL-to-Markdown, LLM PII Redactor, SEO Audit, Email MX/DMARC, Domain RDAP & OSV CVE MCP Server",
+  "repository": {
+    "url": "https://github.com/Kai6Iu/ai-agent-web-seo-security-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kai6iu-api-directory.pages.dev/mcp/web-security"
+    }
+  ]
+}
