@@ -1,12 +1,14 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Kai6Iu/ai-agent-web-seo-security-mcp",
-  "description": "URL-to-Markdown, LLM PII Redactor, SEO Audit, Email MX/DMARC, Domain RDAP & OSV CVE MCP Server",
+  "title": "Web RAG Markdown, PII Redactor, SEO & CVE MCP",
+  "description": "URL-to-Markdown RAG, LLM PII/secret redactor, SEO/AI-bot audit, email MX/DMARC & OSV CVE scan.",
   "repository": {
     "url": "https://github.com/Kai6Iu/ai-agent-web-seo-security-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "websiteUrl": "https://kai6iu-dev-tools.pages.dev/",
   "remotes": [
     {
       "type": "streamable-http",
