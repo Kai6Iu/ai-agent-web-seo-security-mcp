@@ -34,3 +34,22 @@ Full 20-API Directory: https://kai6iu-api-directory.pages.dev/
 ## License
 
 MIT License.
+
+## Remote Streamable HTTP MCP (Zero Install — Free Trial + `X-RapidAPI-Key` PRO)
+
+- **Free Demo**: **6 free live tool calls/day per IP per server** (catalog `list_all_20_b2b_apis` is always free).
+- **Unlimited Production PRO ($2.99–$3.99/mo)**: Subscribe on [RapidAPI Hub](https://rapidapi.com/JackyLiu-boRo32sc0/api/url-to-clean-markdown-ai-article-extractor-api) and pass header `X-RapidAPI-Key: YOUR_KEY` (or `Authorization: Bearer YOUR_KEY`).
+- **All 8 Official MCP Servers**: https://kai6iu.github.io/mcp-servers/
+
+```json
+{
+  "mcpServers": {
+    "kai6iu-dir-websec": {
+      "url": "https://kai6iu-api-directory.pages.dev/mcp/web-security",
+      "headers": {
+        "X-RapidAPI-Key": "YOUR_RAPIDAPI_KEY"
+      }
+    }
+  }
+}
+```
